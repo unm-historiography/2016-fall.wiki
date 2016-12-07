@@ -1,0 +1,1 @@
+Hercules was the son of Zeus and a mortal woman.  Because of this, Hera, Zeus' wife, tried to make Hercules' life very difficult.  Hercules had to undergo a series of tasks knows as the Twelve Labors. King Eurytus insulted Hercules, and in revenge, Hercules attacks the kingdom and captures Princess Iole, whom he sends to Deianeira.
